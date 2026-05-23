@@ -1,0 +1,3 @@
+Es importante que un desarrollador sepa usar la terminal porque le permite
+navegar, crear, mover y organizar archivos de manera rápida dentro de un proyecto.
+Además, facilita el uso de herramientas como Git y mejora la eficiencia al programar.
